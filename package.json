@@ -1,0 +1,20 @@
+{
+    "name": "full-sanctions-screener",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Screen entities against OFAC SDN, EU, UN, and UK OFSI sanctions lists via instant API",
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "apify": "^3.3.2",
+        "node-fetch": "^3.3.2",
+        "fast-xml-parser": "^4.5.1"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "echo \"No tests yet\" && exit 0"
+    },
+    "author": "George The Developer",
+    "license": "ISC"
+}

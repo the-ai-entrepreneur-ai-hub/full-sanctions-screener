@@ -1,0 +1,10 @@
+{
+    "actorSpecification": 1,
+    "name": "full-sanctions-screener",
+    "title": "Full Sanctions Screener API",
+    "description": "Screen entities against OFAC SDN, EU, UN, and UK OFSI sanctions lists with fuzzy matching. Instant API with standby mode.",
+    "version": "1.0",
+    "buildTag": "latest",
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile"
+}

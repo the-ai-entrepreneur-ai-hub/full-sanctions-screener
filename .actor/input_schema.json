@@ -1,0 +1,44 @@
+{
+    "title": "Full Sanctions Screener API",
+    "description": "Screen entities against OFAC SDN, EU, UN, and UK OFSI sanctions lists. Use in standby mode for instant API responses.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "queries": {
+            "title": "Entity Names (Batch Mode)",
+            "description": "List of entity names to screen in batch mode. Leave empty for standby/API mode.",
+            "type": "array",
+            "editor": "stringList",
+            "default": []
+        },
+        "lists": {
+            "title": "Sanctions Lists",
+            "description": "Which sanctions lists to check (comma-separated: ofac,eu,un,uk). Default is all.",
+            "type": "string",
+            "default": "ofac,eu,un,uk",
+            "editor": "textfield"
+        },
+        "fuzzyMatch": {
+            "title": "Fuzzy Matching",
+            "description": "Enable fuzzy name matching with Levenshtein distance and Soundex.",
+            "type": "boolean",
+            "default": true
+        },
+        "matchThreshold": {
+            "title": "Match Threshold",
+            "description": "Minimum similarity score (0-1) to include a match. Lower = more results, higher = stricter.",
+            "type": "number",
+            "default": 0.7,
+            "minimum": 0.1,
+            "maximum": 1.0
+        },
+        "maxResults": {
+            "title": "Max Results Per Query",
+            "description": "Maximum number of matches to return per entity query.",
+            "type": "integer",
+            "default": 10,
+            "minimum": 1,
+            "maximum": 100
+        }
+    }
+}
